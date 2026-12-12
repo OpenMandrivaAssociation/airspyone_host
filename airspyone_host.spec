@@ -16,6 +16,7 @@ Source0:	https://github.com/airspy/airspyone_host/archive/refs/tags/v%{version}.
 
 BuildRequires:	pkgconfig(libusb)
 BuildRequires:	cmake
+BuildRequires:	make
 Requires:       systemd
 
 %description
